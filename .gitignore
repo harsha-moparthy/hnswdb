@@ -1,0 +1,6 @@
+bench/cache/
+*.idx
+*.snap
+/hnswdb
+/bench-bin
+.DS_Store
